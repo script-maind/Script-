@@ -1,0 +1,2 @@
+-- pub metod
+print("hola")
